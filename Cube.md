@@ -1,1 +1,0 @@
-Cubes merge together when they have same value and get a new value
