@@ -1,3 +1,3 @@
 Also, visit:
-* [Cube](https://github.com/Pomichal/ChainCubeClone/wiki/Cube)
+* [CubeBehaviour](https://github.com/Pomichal/ChainCubeClone/wiki/CubeBehaviour)
 * [Home](https://github.com/Pomichal/ChainCubeClone/wiki)
