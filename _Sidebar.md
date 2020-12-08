@@ -2,6 +2,6 @@
 [About](https://github.com/Pomichal/ChainCubeClone/wiki/About)
 ## Scripts
 Insert some scripts here
-### Behaviours
+### [Behaviours](https://github.com/Pomichal/ChainCubeClone/wiki/Behaviours)
  * [CubeBehaviour](https://github.com/Pomichal/ChainCubeClone/wiki/CubeBehaviour)
  * [ParticleBehaviour](https://github.com/Pomichal/ChainCubeClone/wiki/ParticleBehaviour)
